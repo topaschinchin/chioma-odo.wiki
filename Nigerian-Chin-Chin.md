@@ -1,3 +1,3 @@
-Do you want a taste of [Nigerian chin chin](https://topaschinchin.com/), then we are the perfect place for you. Because you can sample and savor the richness of all your favorite fruits or flavors in one pack, our variety pack of all the flavors makes it even more enjoyable.
+Do you want a taste of [**Nigerian chin chin**](https://topaschinchin.com/), then we are the perfect place for you. Because you can sample and savor the richness of all your favorite fruits or flavors in one pack, our variety pack of all the flavors makes it even more enjoyable.
 
 [![](https://s3.amazonaws.com/6silo.penzu.com/photos/11054029/big/Chin_Chin_African_Snack.jpg?1667563114)](https://topaschinchin.com/)
