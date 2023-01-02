@@ -1,5 +1,4 @@
-_**Summary:_
-_**_
+_**Summary:**_
 _**Typically, it is prepared ahead of time for holidays like Christmas and Spring. Although it is discovered elsewhere in Nigeria, chin-chin is best known in Nigeria because of its intimate ties to the heritage and culture of the country.**_
 
 [![](https://cdn.shopify.com/s/files/1/0607/9122/6547/products/F02A0498-min_540x.jpg?v=1651758579)](https://topaschinchin.com/)
